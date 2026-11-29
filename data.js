@@ -12,6 +12,7 @@
 // ---------- UI chrome strings (nav, buttons, labels, headings) ----------
 const UI = {
   en: {
+    csrCredit: "This website is developed and maintained by Click 4 Tech Solutions PLT as part of its Corporate Social Responsibility (CSR) initiative.",
     navHome: "Home", navAbout: "About Temple", navCommittee: "Temple Committee", navDeities: "Deities",
     railBrandLine1: "Sri Subramaniar", railBrandLine2: "Alayam", railBrandLoc: "Lok Kawi, Kota Kinabalu",
     navCalendar: "Event Calendar", navTimings: "Pooja Timings", navGallery: "Gallery",
@@ -95,6 +96,7 @@ const UI = {
     fridayAnnathanamNoUpcoming: "No Fridays are listed yet — please check back soon."
   },
   bm: {
+    csrCredit: "Laman web ini dibangunkan dan diselenggara oleh Click 4 Tech Solutions PLT sebagai sebahagian daripada inisiatif Tanggungjawab Sosial Korporat (CSR) syarikat.",
     navHome: "Utama", navAbout: "Tentang Kuil", navCommittee: "Jawatankuasa Kuil", navDeities: "Dewa-Dewi",
     railBrandLine1: "Sri Subramaniar", railBrandLine2: "Alayam", railBrandLoc: "Lok Kawi, Kota Kinabalu",
     navCalendar: "Kalendar Acara", navTimings: "Waktu Pooja", navGallery: "Galeri",
@@ -178,6 +180,7 @@ const UI = {
     fridayAnnathanamNoUpcoming: "Belum ada hari Jumaat disenaraikan — sila semak semula nanti."
   },
   ta: {
+    csrCredit: "இந்த இணையதளம் Click 4 Tech Solutions PLT நிறுவனத்தின் பெருநிறுவன சமூகப் பொறுப்பு (CSR) முயற்சியின் ஒரு பகுதியாக உருவாக்கப்பட்டு பராமரிக்கப்படுகிறது.",
     navHome: "முகப்பு", navAbout: "கோயில் பற்றி", navCommittee: "கோயில் குழு", navDeities: "தெய்வங்கள்",
     railBrandLine1: "ஸ்ரீ சுப்ரமணியர்", railBrandLine2: "ஆலயம்", railBrandLoc: "லோக் காவி, கோத்தா கினபாலு",
     navCalendar: "நிகழ்வு நாட்காட்டி", navTimings: "பூஜை நேரங்கள்", navGallery: "படத்தொகுப்பு",
@@ -265,6 +268,7 @@ const UI = {
   // ritual terms (Pooja, Annathanam, Ubayakarar, Seva) are kept in Latin script
   // on purpose so they match the signage devotees see at the temple.
   zh: {
+    csrCredit: "本网站由 Click 4 Tech Solutions PLT 开发与维护，是该公司企业社会责任（CSR）项目的一部分。",
     navHome: "首页", navAbout: "关于本庙", navCommittee: "庙宇理事会", navDeities: "神明",
     railBrandLine1: "斯里苏布拉马尼亚", railBrandLine2: "庙", railBrandLoc: "洛卡威，亚庇",
     navCalendar: "活动日历", navTimings: "Pooja 时间表", navGallery: "相册",
