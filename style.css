@@ -1426,3 +1426,6 @@ img{display:block;max-width:100%;}
 @media (max-width:760px){
   .prayer-grid{grid-template-columns:1fr;}
 }
+
+/* ---------- CSR credit (home screen) ---------- */
+.csr-credit{margin:18px auto 0;max-width:640px;text-align:center;font-size:12px;line-height:1.6;opacity:.75;}
